@@ -1,0 +1,245 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #101827, #25204a, #173b58);
+  color: #fff;
+  min-height: 100vh;
+  padding: 22px 14px;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  margin: auto;
+}
+
+.brand {
+  text-align: center;
+  margin: 15px 0 25px;
+}
+
+.logo {
+  width: 58px;
+  height: 58px;
+  margin: auto;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  font-size: 30px;
+  font-weight: bold;
+  box-shadow: 0 8px 25px #0005;
+}
+
+.brand h1 {
+  font-size: 32px;
+  margin-top: 12px;
+  letter-spacing: 1px;
+}
+
+.brand p {
+  color: #c7c4e8;
+  margin-top: 6px;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  padding: 23px;
+  box-shadow: 0 15px 40px #0004;
+}
+
+.panel h2 {
+  font-size: 22px;
+  margin-bottom: 9px;
+}
+
+.muted {
+  color: #c7c4e8;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 17px 0 8px;
+}
+
+label input[type="checkbox"] {
+  width: auto;
+  margin-right: 7px;
+  accent-color: #a78bfa;
+}
+
+select,
+input[type="text"] {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ffffff30;
+  border-radius: 12px;
+  background: #20233e;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+}
+
+select:focus,
+input:focus {
+  border-color: #c084fc;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#findBtn {
+  width: 100%;
+  margin-top: 22px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.small {
+  color: #c7c4e8;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.status {
+  text-align: center;
+  color: #fcd34d;
+  font-size: 14px;
+  margin-top: 15px;
+  min-height: 20px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.chat-header h2 {
+  margin-bottom: 5px;
+}
+
+.chat-header .muted {
+  margin-bottom: 0;
+}
+
+.live {
+  color: #86efac;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.messages {
+  height: 350px;
+  overflow-y: auto;
+  padding: 13px;
+  background: #101827;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  max-width: 85%;
+  padding: 11px 14px;
+  border-radius: 15px;
+  background: #343858;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  align-self: flex-start;
+}
+
+.message.mine {
+  background: #7447c7;
+  align-self: flex-end;
+}
+
+.message img {
+  display: block;
+  max-width: 100%;
+  max-height: 200px;
+  border-radius: 9px;
+  margin-top: 5px;
+}
+
+.chat-actions {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+
+.chat-actions input[type="text"] {
+  min-width: 0;
+  flex: 1;
+}
+
+.secondary {
+  background: #343858;
+  padding: 14px 12px;
+}
+
+.end-btn {
+  width: 100%;
+  margin-top: 14px;
+  background: #dc3545;
+}
+
+footer {
+  text-align: center;
+  color: #aaa8c8;
+  font-size: 11px;
+  line-height: 1.7;
+  margin: 22px 0 10px;
+}
+
+@media (max-width: 380px) {
+  .panel {
+    padding: 17px;
+  }
+
+  .chat-actions {
+    flex-wrap: wrap;
+  }
+
+  .chat-actions input[type="text"] {
+    flex-basis: 100%;
+    order: -1;
+  }
+
+  .chat-actions button {
+    flex: 1;
+  }
+}
