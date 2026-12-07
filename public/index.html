@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <title>MoodNear - Talk to Someone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="brand">
+      <div class="logo">M</div>
+      <h1>MoodNear</h1>
+      <p>You feel. We connect.</p>
+    </header>
+
+    <section id="setup" class="panel">
+      <h2>Find your conversation</h2>
+      <p class="muted">A temporary, anonymous conversation.</p>
+
+      <label for="age">
+        <input type="checkbox" id="age">
+        I confirm that I am 18 years or older.
+      </label>
+
+      <label for="mood">How are you feeling?</label>
+      <select id="mood">
+        <option value="Happy">😊 Happy</option>
+        <option value="Sad">😔 Sad</option>
+        <option value="Romantic">❤️ Romantic</option>
+        <option value="Chill">😎 Chill</option>
+        <option value="Emotional">💙 Emotional</option>
+        <option value="Talkative">🗣️ Talkative</option>
+      </select>
+
+      <label for="gender">Your gender</label>
+      <select id="gender">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="preference">Who would you like to talk to?</label>
+      <select id="preference">
+        <option value="Anyone">Anyone</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="scope">Find people</label>
+      <select id="scope">
+        <option value="India">Across India</option>
+        <option value="Nearby">Nearby (within 50 km)</option>
+      </select>
+
+      <p class="small">
+        Nearby matching requires location permission.
+        Your exact location is not shown to your chat partner.
+      </p>
+
+      <button id="findBtn">Find Someone</button>
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+
+    <section id="chat" class="panel hidden">
+      <div class="chat-header">
+        <div>
+          <h2>Anonymous Chat</h2>
+          <p class="muted">You are connected to a stranger.</p>
+        </div>
+        <span class="live">● Connected</span>
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite"></div>
+
+      <div class="chat-actions">
+        <input type="file" id="imageInput" accept="image/*" hidden>
+        <button id="imageBtn" class="secondary" type="button">Photo</button>
+        <input id="messageInput" type="text" maxlength="2000"
+          placeholder="Write a message..." autocomplete="off">
+        <button id="sendBtn" type="button">Send</button>
+      </div>
+
+      <button id="endBtn" class="end-btn" type="button">End Chat</button>
+      <p class="small">
+        Never share passwords, OTPs, financial details or personal information.
+        Screenshots may still be possible.
+      </p>
+    </section>
+
+    <footer>
+      <p>18+ only · Be kind · Respect privacy</p>
+      <p>Do not use MoodNear for harassment or harmful content.</p>
+    </footer>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
